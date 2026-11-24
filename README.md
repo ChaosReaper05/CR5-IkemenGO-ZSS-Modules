@@ -19,3 +19,6 @@ Inspired by Capcom Vs. SNK 2, this module attempts to mimic the game's GP system
 
 ### Score Battle
 A gamemode centered around the score system. Players now win not by depleting the opponent's health, but by earning more points than the other player.
+
+### King of the Hill
+A gamemode where players win by maintaining control of the center of the stage longer than the opponent.
