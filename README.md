@@ -7,7 +7,7 @@ This is a repository for all my modules for the Ikemen GO engine
 > All of the modules in this repository are meant for the [**1.0.0**](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/v1.0.0) version. It's possible that they may work on nightly builds or future versions, but it's not guaranteed.
 
 ## Downloading and installing
-Use the green **"<> Code"** button to download the latest version
+Use the green **"<> Code"** button to download the latest version  
 Installation instructions can be found on the README file inside each folder
 
 ## List of modules
